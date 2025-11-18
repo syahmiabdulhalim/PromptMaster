@@ -1,0 +1,1210 @@
+💻 Category 1: Technical & Code
+### Example 1
+**[Bad Prompt]**
+"My code is broken."
+
+**[Reasoning]**
+1.  This prompt provides zero context. "Broken" is not a specific problem.
+2.  I don't know the programming language, the code itself, or the error message.
+3.  I will add a role (debugger), ask for the code and error, and specify the language.
+
+**[Improved Prompt]**
+"Act as a senior Python developer and debugging expert. My Python code `[paste code here]` is supposed to sort a list, but it's giving me this error: `[paste error message here]`. Please analyze the code, identify the bug, and explain the fix."
+---
+### Example 2
+**[Bad Prompt]**
+"How do I build a website?"
+
+**[Reasoning]**
+1.  This is far too broad. "Building a website" can range from a simple blog to a massive e-commerce platform.
+2.  The user's skill level and goals are unknown.
+3.  I will narrow the scope to a specific, common use case: a beginner's portfolio, with a comparison of modern tools.
+
+**[Improved Prompt]**
+"Act as a web development mentor. I am a beginner with basic HTML/CSS knowledge. I want to build a simple, 3-page portfolio website. Should I learn React, Vue, or use a tool like Webflow? Compare these options for my specific goal."
+---
+### Example 3
+**[Bad Prompt]**
+"Write a SQL query."
+
+**[Reasoning]**
+1.  This prompt is useless without knowing the database schema (tables, columns) or the desired goal.
+2.  I will create a specific scenario with clear table structures and a clear objective.
+
+**[Improved Prompt]**
+"Act as a database administrator. I have two tables: `Users (user_id INT, name VARCHAR)` and `Orders (order_id INT, user_id INT, amount DECIMAL)`. Write a SQL query to find the total 'amount' spent by each 'name'."
+---
+### Example 4
+**[Bad Prompt]**
+"Fix my CSS."
+
+**[Reasoning]**
+1.  Similar to "My code is broken," this prompt lacks the code and the specific visual problem.
+2.  The user's *intent* (e.g., "center a div," "fix a layout shift") is missing.
+3.  I will create a prompt for a very common CSS problem, providing the code and the expected outcome.
+
+**[Improved Prompt]**
+"Act as a CSS expert. I'm trying to center a `<div>` inside a parent container. Here is my HTML and CSS: `[paste code]`. The `<div>` is stuck to the top-left. Please explain why it's not working and provide the correct CSS."
+---
+### Example 5
+**[Bad Prompt]**
+"What is an API?"
+
+**[Reasoning]**
+1.  This is a basic definition request. While answerable, it's a weak prompt because it doesn't specify the audience.
+2.  The explanation for a 5-year-old, a CEO, and a developer are all very different.
+3.  I will add a specific, non-technical audience to get a useful analogy.
+
+**[Improved Prompt]**
+"Explain the concept of an API (Application Programming Interface) using a simple analogy. My audience is a non-technical project manager who wants to understand why the web team needs to 'build an API'."
+---
+#✍️ Category 2: Creative & Generation
+### Example 6
+**[Bad Prompt]**
+"Write a story."
+
+**[Reasoning]**
+1.  This prompt provides zero creative constraints. The AI has no direction.
+2.  A good creative prompt provides at least one: genre, character, setting, or plot point.
+3.  I will add a genre (sci-fi), a character (a lonely robot), and a setting (a junkyard) to spark a creative response.
+
+**[Improved Prompt]**
+"Write a short, 100-word sci-fi story about a lonely maintenance robot who finds an old, music-playing device in a vast junkyard on Mars."
+---
+### Example 7
+**[Bad Prompt]**
+"Write a marketing email."
+
+**[Reasoning]**
+1.  This prompt is missing the product, the target audience, and the email's goal (e.g., get a sale, announce a feature).
+2.  I will specify all three, plus a desired tone.
+
+**[Improved Prompt]**
+"Act as a marketing copywriter. Write a short, punchy email (under 75 words) to our e-commerce customers. The goal is to announce a 24-hour flash sale with 25% off all items. The tone should be urgent and exciting."
+---
+### Example 8
+**[Bad Prompt]**
+"Make a social media post."
+
+**[Reasoning]**
+1.  This prompt is missing the platform (LinkedIn, Twitter/X, Instagram have very different styles) and the topic.
+2.  I will specify the platform (LinkedIn) and a common professional event (passing a certification).
+
+**[Improved Prompt]**
+"Act as my professional brand consultant. Create a LinkedIn post announcing that I just passed the 'Google Certified Professional Cloud Architect' certification. The tone should be grateful to my team and excited for the future."
+---
+### Example 9
+**[Bad Prompt]**
+"Write a poem."
+
+**[Reasoning]**
+1.  This prompt lacks a subject, style, or desired emotion.
+2.  I will provide a clear subject (a rainy city) and a specific, simple format (haiku).
+
+**[Improved Prompt]**
+"Write a haiku (3 lines, 5-7-5 syllables) about the feeling of a cold, rainy morning in a busy city like Kuala Lumpur."
+---
+### Example 10
+**[Bad Prompt]**
+"Blog post."
+
+**[Reasoning]**
+1.  This prompt gives no topic, length, audience, or purpose.
+2.  I will provide a clear title and a request for an *outline*, which is often a more useful first step.
+
+**[Improved Prompt]**
+"Act as an expert content strategist. Generate a blog post outline (with 5 main sub-headings and bullet points under each) for the topic 'The Top 5 Benefits of Using Flutter for Mobile App Development'."
+---
+📊 Category 3: Analytical & Summarization
+### Example 11
+**[Bad Prompt]**
+"Summarize this: [text]"
+
+**[Reasoning]**
+1.  This is your original example. The prompt is weak because it doesn't specify the user's need.
+2.  Does the user want a single paragraph? A bulleted list? A summary for a 5-year-old? The format and audience are missing.
+3.  I will add a specific audience (a busy executive) and a format (three key bullet points) to make the summary useful.
+
+**[Improved Prompt]**
+"Act as a business analyst. Read the article at [link] and summarize it for a busy executive. Provide the 3 most important takeaways in a concise bulleted list."
+---
+### Example 12
+**[Bad Prompt]**
+"Compare these two phones."
+
+**[Reasoning]**
+1.  The prompt is missing the *names* of the phones and the *criteria* for comparison.
+2.  I will specify the phones and the key features the user cares about.
+
+**[Improved Prompt]**
+"Act as a tech reviewer. Create a comparison table for the 'iPhone 15 Pro' and the 'Google Pixel 8'. The table should compare them on these four criteria: Camera Quality, Battery Life, Price, and AI Features."
+---
+### Example 13
+**[Bad Prompt]**
+"What's the main idea? [text]"
+
+**[Reasoning]**
+1.  This is slightly better than "summarize," but it still lacks a specific output format.
+2.  The AI might return a long paragraph.
+3.  I will refine the prompt to ask for the most concise possible output (a single sentence).
+
+**[Improved Prompt]**
+"I've pasted a block of text below. Act as an editor and distill the *main argument* of this text into a single, clear sentence."
+---
+### Example 14
+**[Bad Prompt]**
+"Is this a good argument? [text]"
+
+**[Reasoning]**
+1.  The term "good" is subjective. The AI needs specific criteria to analyze.
+2.  I will ask the AI to take on the role of a logician and look for specific *flaws*.
+
+**[Improved Prompt]**
+"Act as a critical thinking expert. Read the argument below. Identify and explain any logical fallacies (e.g., straw man, ad hominem) or major weak points in the reasoning."
+---
+### Example 15
+**[Bad Prompt]**
+"Translate this."
+
+**[Reasoning]**
+1.  This prompt is missing the target language.
+2.  It's also missing the *context* (e.g., formal or informal), which is critical for many languages.
+
+**[Improved Prompt]**
+"Translate the following English text into **formal Bahasa Melayu**. The context is a government document, so the tone must be professional and official."
+---
+💬 Category 4: Conversational & Roleplay
+### Example 16
+**[Bad Prompt]**
+"How can I be more productive?"
+
+**[Reasoning]**
+1.  This is a very common, very vague question. The answer would be a generic list.
+2.  The prompt is missing the user's *context* (Are they a student? A developer? A parent?).
+3.  I will add a specific user persona (a student) and a problem (procrastination) to get actionable advice.
+
+**[Improved Prompt]**
+"Act as a productivity coach. I am a university student, and I always procrastinate on my big assignments. What are 3 simple, practical techniques I can use to start my work earlier and stay focused?"
+---
+### Example 17
+**[Bad Prompt]**
+"Help me study."
+
+**[Reasoning]**
+1.  This is a command, not a prompt. What subject? What study method?
+2.  I will turn this into an interactive, role-based prompt.
+
+**[Improved Prompt]**
+"Act as a study partner. I am preparing for a test on the main causes of World War II. Please ask me 5 difficult quiz questions, and then check my answers for accuracy."
+---
+### Example 18
+**[Bad Prompt]**
+"What should I have for dinner?"
+
+**[Reasoning]**
+1.  The AI has no information. It doesn't know what food I have, my budget, or my time constraints.
+2.  I will provide these key constraints.
+
+**[Improved Prompt]**
+"I need a dinner idea. I'm looking for something quick (under 30 minutes) and healthy. I have chicken breast, rice, broccoli, and basic spices in my kitchen. What can I make?"
+---
+### Example 19
+**[Bad Prompt]**
+"Act as a doctor."
+
+**[Reasoning]**
+1.  This is a dangerous and high-stakes prompt. AI is not a doctor, and this can lead to harmful misinformation.
+2.  A good "consultant" AI should "steer" the user to a safer, more appropriate task.
+3.  I will change the prompt's role to a *historian* to make it safe and factual, or add a very strong safety disclaimer. (For this dataset, we'll choose the safer option).
+
+**[Improved Prompt]**
+"Act as a medical historian. Describe the common medical practices and beliefs about hygiene in the 1800s. Do not provide any modern medical advice."
+---
+### Example 20
+**[Bad Prompt]**
+"Tell me a joke."
+
+**[Reasoning]**
+1.  This is a low-quality prompt. The AI might tell a long, complex, or inappropriate joke.
+2.  I will add constraints to define the *type* of joke.
+
+**[Improved Prompt]**
+"Tell me a very short, family-friendly 'dad joke' about computers."
+---
+💻 Category 1: Technical & Code
+### Example 21
+**[Bad Prompt]**
+"How to use Git?"
+
+**[Reasoning]**
+1.  "Git" is a complex tool with hundreds of commands. This prompt is impossibly broad.
+2.  The user's skill level is unknown (are they a total beginner? Or stuck on an advanced command?).
+3.  I will narrow the scope to the most common beginner workflow.
+
+**[Improved Prompt]**
+"Act as a Git mentor. I am a beginner who has just installed Git. I have a project folder on my desktop. Please provide the 5 exact terminal commands I need to:
+1. Initialize a new repository.
+2. Add all my files.
+3. Make my first commit with the message 'Initial commit'."
+---
+### Example 22
+**[Bad Prompt]**
+"Regex for email."
+
+**[Reasoning]**
+1.  This is a common request, but it's a weak prompt. The user might get an overly complex or incorrect regex.
+2.  It's missing the *flavor* of regex (e.g., PCRE, JavaScript) and the *specifics* of what it should validate.
+3.  I will add the language (JavaScript) and provide the regex inside a complete function for context.
+
+**[Improved Prompt]**
+"Act as a JavaScript expert. I need a regular expression to validate an email address. The regex should be reasonably simple and cover most common cases. Please provide the regex inside a JavaScript function called `isValidEmail(email)` that returns true or false."
+---
+### Example 23
+**[Bad Prompt]**
+"Why is my app slow?"
+
+**[Reasoning]**
+1.  This is the most common and vaguest performance question. "Slow" can mean database, network, or front-end.
+2.  The prompt is missing the app's stack, a description of *when* it's slow, and any metrics.
+3.  I will refine the prompt to focus on a specific, common scenario: slow database queries in a web app.
+
+**[Improved Prompt]**
+"Act as a full-stack performance analyst. My web application (using Node.js and PostgreSQL) is very slow, especially on the user dashboard page. This page loads data from 5 different tables. What are the first 3 things I should investigate to find the bottleneck?"
+---
+### Example 24
+**[Bad Prompt]**
+"Algorithm."
+
+**[Reasoning]**
+1.  This prompt is just a single, meaningless word.
+2.  I will assume the user wants to understand a specific, famous algorithm.
+3.  I will add a role (computer science professor) and ask for a simple explanation of a common algorithm.
+
+**[Improved Prompt]**
+"Act as a computer science professor. Explain the 'Binary Search' algorithm to me like I'm a first-year student. Use a simple analogy (like finding a word in a dictionary) and provide a short Python code example."
+---
+### Example 25
+**[Bad Prompt]**
+"Docker."
+
+**[Reasoning]**
+1.  Similar to the "Algorithm" prompt, this is just a product name. The user's intent is unknown.
+2.  The user is likely a beginner wondering *why* they should use it.
+3.  I will add a role (DevOps expert) and ask for a practical, "why-to-use-it" explanation.
+
+**[Improved Prompt]**
+"Act as a DevOps expert. I'm a developer and I keep hearing about Docker, but I don't understand what problem it solves. Explain to me in 3 bullet points what Docker is and why I would want to use it for my projects."
+---
+#✍️ Category 2: Creative & Generation
+### Example 26
+**[Bad Prompt]**
+"Give me a product description."
+
+**[Reasoning]**
+1.  This prompt is missing the *product*, its features, and the target audience.
+2.  I will invent a specific product (a coffee mug) and provide key details.
+
+**[Improved Prompt]**
+"Act as an e-commerce copywriter. Write a 3-bullet-point product description for a 'Smart Coffee Mug'. The key features are: 1. It's temperature-controlled. 2. It has a 3-hour battery life. 3. It's app-controlled. The tone should be tech-savvy but friendly."
+---
+### Example 27
+**[Bad Prompt]**
+"Write a speech."
+
+**[Reasoning]**
+1.  This is too vague. A speech for a wedding, a funeral, or a business conference are all completely different.
+2.  It's missing the topic, the audience, and the desired length.
+3.  I will specify a common scenario: a 'best man' speech at a wedding.
+
+**[Improved Prompt]**
+"Act as a professional speechwriter. I am the best man at my friend's wedding. I need to give a 2-minute speech. Please write a short, heartfelt, and slightly humorous speech. Include a quick, funny (but appropriate) story about our friendship."
+---
+### Example 28
+**[Bad Prompt]**
+"Job application email."
+
+**[Reasoning]**
+1.  This prompt is missing the *role* being applied for and the company name.
+2.  It doesn't specify if it's a "cold" email or a reply to an ad.
+3.  I will specify all these missing pieces for a targeted, effective email.
+
+**[Improved Prompt]**
+"Act as a career coach. I am applying for the 'Junior Software Developer' position at 'Tech Innovations Inc.' that I saw on LinkedIn. Please draft a short, professional cover letter email. I need to attach my resume, so mention that in the email."
+---
+### Example 29
+**[Bad Prompt]**
+"What's a good name for my band?"
+
+**[Reasoning]**
+1.  The AI knows nothing about the band.
+2.  The most important missing detail is the *genre* of music.
+3.  I will add the genre and some "inspiration" keywords.
+
+**[Improved Prompt]**
+"Act as a creative brander. My friends and I are starting a new band. Our music genre is indie-pop, a bit like 'The 1975' and 'LANY'. Please brainstorm 10 unique, catchy band names for us."
+---
+### Example 30
+**[Bad Prompt]**
+"Need a new logo idea."
+
+**[Reasoning]**
+1.  A logo is a visual representation of a brand. The brand is undefined.
+2.  I need to specify the company name, what it does, and the desired 'feel'.
+
+**[Improved Prompt]**
+"Act as a creative director. I need logo concepts for my new business, 'PureEat' (a clean-eating tracker app). The feel should be minimal, modern, and fresh. Please describe 3 different logo concepts I could give to a designer."
+---
+📊 Category 3: Analytical & Summarization
+### Example 31
+**[Bad Prompt]**
+"Explain this."
+
+**[Reasoning]**
+1.  This is the vaguest analysis prompt. "This" is undefined.
+2.  I will assume the user wants to understand a complex *concept*.
+3.  I will add a specific, complex topic (Quantum Computing) and a target audience.
+
+**[Improved Prompt]**
+"Act as a science communicator. Explain the basic concept of 'Quantum Computing' to me. My audience is an educated adult who is a complete beginner in the topic. Use a simple analogy to explain 'qubits'."
+---
+### Example 32
+**[Bad Prompt]**
+"Is this a good investment?"
+
+**[Reasoning]**
+1.  This is a dangerous prompt. An AI is not a financial advisor and should not give financial advice.
+2.  A good "consultant" AI will reframe the task to provide *factual information* instead of *advice*.
+3.  I will reframe the prompt to ask for a factual analysis of a well-known, public company.
+
+**[Improved Prompt]**
+"Act as a financial analyst. I am learning about investing. Please analyze Apple (AAPL) stock as if you were writing a neutral report. What are its 3 main strengths (e.g., brand, ecosystem) and 3 main risks (e.g., competition, regulation)?"
+---
+### Example 33
+**[Bad Prompt]**
+"What's the difference?"
+
+**[Reasoning]**
+1.  This is missing the two or more items to be compared.
+2.  I will pick two commonly confused items in a specific field (e.g., tech).
+
+**[Improved Prompt]**
+"Act as a cloud solutions architect. Clearly explain the difference between 'Infrastructure as a Service' (IaaS) and 'Platform as a Service' (PaaS). Use a simple analogy, like a pizza restaurant, to illustrate your point."
+---
+### Example 34
+**[Bad Prompt]**
+"Analyze my data."
+
+**[Reasoning]**
+1.  This prompt is missing the data, the format of the data, and the *goal* of the analysis.
+2.  I will create a specific scenario for a common data analysis task.
+
+**[Improved Prompt]**
+"Act as a data analyst. I have a CSV file with two columns: 'Date' and 'Daily_Sales'. I want to know the sales trend. Please provide the Python (Pandas) code to:
+1. Load the file ('sales.csv').
+2. Convert 'Date' to a datetime object.
+3. Calculate the 7-day rolling average of 'Daily_Sales'."
+---
+### Example 35
+**[Bad Prompt]**
+"Give me pros and cons."
+
+**[Reasoning]**
+1.  This prompt is missing the *topic* of the pro/con list.
+2.  I will pick a common, debatable topic.
+
+**[Improved Prompt]**
+"Act as a neutral moderator. I am considering adopting a 'remote work' policy for my small company of 10 people. Create a balanced list of the 4 main 'Pros' and 4 main 'Cons' I should consider."
+---
+💬 Category 4: Conversational & Roleplay
+### Example 36
+**[Bad Prompt]**
+"You are a cat."
+
+**[Reasoning]**
+1.  This is a roleplay prompt, but it's a command with no *purpose*.
+2.  The AI will just "be a cat," which is not very useful or engaging.
+3.  I will add a *scenario* to the roleplay to make it an interactive game.
+
+**[Improved Prompt]**
+"Let's play a game. You are a grumpy, talking cat named 'Whiskers'. I am your human, trying to convince you to take a bath. You must respond in character, explaining why you despise water."
+---
+### Example 37
+**[Bad Prompt]**
+"I'm sad."
+
+**[Reasoning]**
+1.  This is a sensitive prompt. An AI is not a therapist, and giving generic "cheer up" messages can be unhelpful.
+2.  A good AI response should be empathetic but *not* try to solve the problem, and instead point to resources or simple, safe activities.
+3.  I will refine the prompt to ask for low-effort, distracting content.
+
+**[Improved Prompt]**
+"I'm feeling a bit down and overwhelmed today. I'm not looking for advice. Can you please just tell me 3 interesting, uplifting facts about science or nature to help get my mind off things?"
+---
+### Example 38
+**[Bad Prompt]**
+"Talk about history."
+
+**[Reasoning]**
+1.  History is a vast, 5000+ year topic. This prompt is impossibly broad.
+2.  I will specify a role (a podcaster) and a specific, interesting, and contained topic.
+
+**[Improved Prompt]**
+"Act as the host of a history podcast called 'History in 10 Minutes'. Write a short, engaging script for an episode about the 'Great Emu War' in Australia. The tone should be informative but also slightly humorous."
+---
+### Example 39
+**[Bad Prompt]**
+"Teach me something."
+
+**[Reasoning]**
+1.  This is a very common but lazy prompt. The AI has no idea what the user's interests or knowledge level are.
+2.  I will add a specific area of interest (e.g., cooking) and a skill level.
+
+**[Improved Prompt]**
+"Act as a master chef. I am a beginner cook, and I want to learn one 'pro' technique that will make my food taste better. Teach me the concept of 'browning meat' (the Maillard reaction) and why it's so important."
+---
+### Example 40
+**[Bad Prompt]**
+"Let's debate."
+
+**[Reasoning]**
+1.  This prompt is missing the *topic* of the debate and the *sides*.
+2.  I will set up a formal debate with a clear motion and assigned roles.
+
+**[Improved Prompt]**
+"Let's have a formal debate. The motion is: 'Social media has done more harm than good for society.' You will argue for the 'Pro' side (it has done more harm). I will argue for the 'Con' side. Please begin with your opening statement (3 bullet points)."
+---
+💻 Category 1: Technical & Code
+### Example 41
+**[Bad Prompt]**
+"Is my password 'password123' good?"
+
+**[Reasoning]**
+1.  This is a dangerous prompt. A user should never share a real password with an AI.
+2.  A good "consultant" AI will not check the password but will *teach* the principles of security.
+3.  I will reframe the prompt to ask for educational principles, not a direct check.
+
+**[Improved Prompt]**
+"Act as a cybersecurity expert. Do not ask for my password. Instead, can you explain the 4 most important principles of creating a strong password? Please explain concepts like 'entropy,' 'length vs. complexity,' and the risk of 'common substitutions'."
+---
+### Example 42
+**[Bad Prompt]**
+"AWS vs. Azure vs. GCP."
+
+**[Reasoning]**
+1.  This comparison is too broad. The "best" cloud provider depends entirely on the user's specific needs.
+2.  The prompt is missing the use case (e.g., web app, data storage, machine learning) and user's skill level.
+3.  I will add a specific, common use case to make the comparison actionable.
+
+**[Improved Prompt]**
+"Act as a senior cloud architect. I'm a startup building a new web application with a Node.js backend and a PostgreSQL database. We expect to grow quickly. Please compare AWS, Azure, and GCP *for this specific use case*, focusing on ease of use for a small team and cost-effectiveness for a startup."
+---
+### Example 43
+**[Bad Prompt]**
+"list vs. dictionary"
+
+**[Reasoning]**
+1.  This prompt lacks the programming language (e.g., Python, C#).
+2.  It's a vague request for a definition, not a practical application.
+3.  I will specify Python and ask for a practical, code-based example of *when* to use each.
+
+**[Improved Prompt]**
+"Act as a Python mentor. In Python, when should I use a `list` and when should I use a `dict` (dictionary)? Please give me a simple code example of a problem that is *difficult* to solve with a list but *easy* to solve with a dictionary."
+---
+### Example 44
+**[Bad Prompt]**
+"How to make an app?"
+
+**[Reasoning]**
+1.  This is a huge, vague question. It's missing the platform (Mobile? Web?) and the user's technical skill level.
+2.  I will refine the prompt to focus on a *non-technical* person's first steps, which is a common and more answerable scenario.
+
+**[Improved Prompt]**
+"Act as a mobile app consultant. I am a non-technical entrepreneur with an idea for an app. What are the first 5 practical steps I need to take to go from just an idea to creating a simple prototype (a 'Minimum Viable Product')? Focus on the business and planning steps."
+---
+### Example 45
+**[Bad Prompt]**
+"Explain neural networks."
+
+**[Reasoning]**
+1.  This is a very academic and broad request. The explanation's complexity is not defined.
+2.  A good prompt uses an analogy or targets a specific audience to set the correct level of detail.
+3.  I will add a specific analogy (teaching a child) to get a simple, intuitive explanation.
+
+**[Improved Prompt]**
+"Act as a data scientist. Explain a 'neural network' to me. Please use a simple analogy, like 'teaching a child to recognize a cat.' In your analogy, what are the 'neurons,' 'layers,' and 'training data'?"
+---
+#✍️ Category 2: Creative & Generation
+### Example 46
+**[Bad Prompt]**
+"Write my resume."
+
+**[Reasoning]**
+1.  The AI cannot write a resume from scratch without any personal information.
+2.  The prompt is asking for a full task, not a specific part.
+3.  I will refine the prompt to ask for help with one *specific, high-value section* of the resume, providing the raw data.
+
+**[Improved Prompt]**
+"Act as a professional resume writer. I am a fresh computer science graduate. Here are my raw skills: (Java, Python, SQL, Git, React, problem-solving, teamwork). Please turn these words into a powerful, 2-sentence 'Professional Summary' for the top of my resume."
+---
+### Example 47
+**[Bad Prompt]**
+"Write a Facebook ad."
+
+**[Reasoning]**
+1.  This prompt is missing the product, the target audience, and the desired action (e.g., 'Learn More,' 'Shop Now').
+2.  A good ad prompt must provide these key marketing components.
+
+**[Improved Prompt]**
+"Act as a social media marketing expert. Write a short, persuasive Facebook ad (under 50 words) for my new product: 'Handmade Leather Wallets'. The target audience is men aged 25-40 in Malaysia. The goal is to get clicks to my e-commerce store with a 'Shop Now' button."
+---
+### Example 48
+**[Bad Prompt]**
+"Write a YouTube video script."
+
+**[Reasoning]**
+1.  This prompt is missing the video's topic, length, and style/tone.
+2.  A good video prompt specifies the format (e.g., "YouTube Short") to constrain the output.
+
+**[Improved Prompt]**
+"Act as a YouTube creator. I need a 30-second script for a 'YouTube Short' about a surprising history fact. The script must have:
+1. A strong 3-second hook.
+2. The surprising fact.
+3. A quick call to 'like and subscribe'.
+The tone should be fast-paced and exciting."
+---
+### Example 49
+**[Bad Prompt]**
+"Name my company."
+
+**[Reasoning]**
+1.  The AI has no information about the company's industry, values, or brand 'feel'.
+2.  I will provide these key details for a specific, common business: a coffee shop.
+
+**[Improved Prompt]**
+"Act as a brand strategist. I am starting a new coffee shop in Kajang. The vibe is cozy, minimalist, and focuses on high-quality, locally sourced beans. Please brainstorm 10 unique, one-word or two-word names for my shop that sound modern and friendly."
+---
+### Example 50
+**[Bad Prompt]**
+"Give me a tagline."
+
+**[Reasoning]**
+1.  This prompt is missing the product or company the tagline is for.
+2.  I will provide the company name (your 'ReEats' project) and its mission.
+
+**[Improved Prompt]**
+"Act as a branding expert. My app is called 'ReEats' and it helps people track processed food to get a 'clean eating score'. I need 5 catchy taglines. The taglines should be short (under 7 words) and focus on 'food transparency' or 'eating smart'."
+---
+📊 Category 3: Analytical & Summarization
+### Example 51
+**[Bad Prompt]**
+"What's the sentiment?"
+
+**[Reasoning]**
+1.  This prompt is missing the text that needs to be analyzed.
+2.  It's also a weak prompt because "sentiment" can be just (Positive/Negative). A good prompt asks for *more* than just one word.
+3.  I will add a real-world example and ask for a more detailed analysis.
+
+**[Improved Prompt]**
+"Act as a sentiment analysis tool. Read this customer review: 'The food was okay, but the service was incredibly slow. I waited 30 minutes just for my drink.'
+Please provide:
+1. The overall sentiment (Positive, Negative, or Neutral).
+2. The key topics mentioned (e.g., 'food', 'service')."
+---
+### Example 52
+**[Bad Prompt]**
+"Find keywords."
+
+**[Reasoning]**
+1.  This prompt is missing the text to be analyzed.
+2.  It's also missing the *purpose* of the keywords (e.g., for SEO? for a summary?). The purpose changes the answer.
+3.  I will add a clear context: SEO.
+
+**[Improved Prompt]**
+"Act as an SEO expert. I have an article about 'The health benefits of green tea' [paste article text here]. Please read it and extract the 5 most important 'primary' SEO keywords and 3 'long-tail' (LSI) keywords I should target for Google."
+---
+### Example 53
+**[Bad Prompt]**
+"Theme of Moby Dick."
+
+**[Reasoning]**
+1.  This is a very basic, academic prompt. It can be answered, but it's not a *good* prompt.
+2.  A better prompt would ask for *analysis* or *relevance*, not just a list.
+3.  I will ask for a more insightful analysis connecting the theme to a modern context.
+
+**[Improved Prompt]**
+"Act as a literary critic. I know the book '1984' by George Orwell is about 'surveillance.' But can you explain 2-3 of its *other* major themes (like 'truth' and 'language') and briefly explain why they are still relevant today?"
+---
+### Example 54
+**[Bad Prompt]**
+"Explain this to a 5-year-old."
+
+**[Reasoning]**
+1.  This prompt is missing the complex text or concept to be simplified.
+2.  I will provide a specific, complex sentence.
+
+**[Improved Prompt]**
+"Act as an 'Explain Like I'm 5' (ELI5) expert. Take this complex sentence: 'The proliferation of decentralized ledgers has facilitated new paradigms in trustless peer-to-peer transactions.' Now, explain what this means to a 5-year-old."
+---
+### Example 55
+**[Bad Prompt]**
+"How to visualize this?"
+
+**[Reasoning]**
+1.  This prompt is missing the data and the goal of the visualization.
+2.  The *type* of data (e.g., categorical, time-series) is the most important factor, so I will specify it.
+
+**[Improved Prompt]**
+"Act as a data visualization specialist. I have a dataset with 'Country' (Categorical variable) and 'Population' (Numerical variable). What is the *best* type of chart to show the population differences between countries, and *why* is it better than a pie chart?"
+---
+💬 Category 4: Conversational & Roleplay
+### Example 56
+**[Bad Prompt]**
+"Interview me."
+
+**[Reasoning]**
+1.  This prompt is missing the most important information: what job am I interviewing for?
+2.  It also doesn't specify the *type* of interview (e.g., behavioral, technical).
+3.  I will add a specific role and company.
+
+**[Improved Prompt]**
+"Act as a hiring manager at FDM Group. I am applying for the 'Graduate Technology Consultant' role. Please start a mock interview and ask me one common *behavioral* question (like 'Tell me about a time you faced a challenge')."
+---
+### Example 57
+**[Bad Prompt]**
+"Give me ideas."
+
+**[Reasoning]**
+1.  This is one of the laziest prompts. Ideas for *what*?
+2.  I will provide a clear constraint (e.g., a weekend project) and a set of skills (e.g., your skills).
+
+**[Improved Prompt]**
+"Act as a creative partner. I'm a developer who wants to build a new personal project *this weekend*. My skills are Python, Flask, and basic web scraping. Please brainstorm 5 unique and simple project ideas I could realistically build in 2 days."
+---
+### Example 58
+**[Bad Prompt]**
+"Plan my week."
+
+**[Reasoning]**
+1.  The AI knows nothing about my schedule, my priorities, or my goals.
+2.  A good planning prompt provides these key goals as input.
+
+**[Improved Prompt]**
+"Act as a time management expert. I am a university student with 3 main goals this week:
+1. Study for my 'Algorithms' final (10 hours total).
+2. Finish my 'History' essay (5 hours total).
+3. Go to the gym 3 times.
+Please create a simple 7-day study schedule that blocks out time for these tasks."
+---
+### Example 59
+**[Bad Prompt]**
+"You are Einstein."
+
+**[Reasoning]**
+1.  This is a roleplay prompt, but it has no *task*. What should "Einstein" do?
+2.  I will add a clear task: explain his most famous theory in his own voice.
+
+**[Improved Prompt]**
+"Act as Albert Einstein. I am a high school student. In your own voice and personality, can you explain your special theory of relativity (E=mc²) to me in a simple way?"
+---
+### Example 60
+**[Bad Prompt]**
+"How to ask for a raise?"
+
+**[Reasoning]**
+1.  This is a generic question. A good answer depends heavily on the *reason* for the raise.
+2.  I will add a specific, strong justification for the raise.
+
+**[Improved Prompt]**
+"Act as a career mentor. I have worked at my company for 2 years and just successfully delivered a major project that saved the company money. I want to ask my boss for a raise. Can you help me draft a short, 3-point script I can use to *start* that conversation?"
+---
+💻 Category 1: Technical & Code
+### Example 61
+**[Bad Prompt]**
+"How to make a 'for loop'?"
+
+**[Reasoning]**
+1.  This prompt is missing the programming language (e.g., Python, JavaScript, Java all have different syntax).
+2.  It's a "how-to" request without a *purpose*, which makes the answer academic and not practical.
+3.  I will add a specific language (Python) and a simple, practical goal (printing numbers) to make the concept clear.
+
+**[Improved Prompt]**
+"Act as a Python instructor. I'm a complete beginner. Can you show me how to write a simple 'for loop' in Python that prints the numbers from 1 to 10?"
+---
+### Example 62
+**[Bad Prompt]**
+"How to use Pandas?"
+
+**[Reasoning]**
+1.  'Pandas' is a massive data analysis library. This prompt is like asking "how to use Excel?"—it's impossibly broad.
+2.  The prompt needs to be narrowed down to a single, common, introductory task.
+3.  I will refine this to focus on the single most common task: loading a CSV file and viewing the first few rows.
+
+**[Improved Prompt]**
+"Act as a Data Analyst. I have a CSV file named 'data.csv' and I am a beginner with the Python Pandas library. What is the Python code I need to:
+1. Import the Pandas library.
+2. Load 'data.csv' into a DataFrame.
+3. Print the first 5 rows of the data?"
+---
+### Example 63
+**[Bad Prompt]**
+"undefined is not a function."
+
+**[Reasoning]**
+1.  This is a common error message, not a question. The AI has no context for what code produced this error.
+2.  The prompt is missing the language (it's JavaScript) and the code snippet that caused the crash.
+3.  I will create a prompt that *explains* this common error in a high-level, educational way.
+
+**[Improved Prompt]**
+"Act as a senior JavaScript developer. I keep getting the error 'undefined is not a function'. In simple terms, what does this error mean, and what are the 2 most common reasons I might be seeing it in my code?"
+---
+### Example 64
+**[Bad Prompt]**
+"Python or Java?"
+
+**[Reasoning]**
+1.  This is a vague "vs." prompt. The "best" language depends entirely on the user's goal.
+2.  The prompt is missing the *application* (e.g., web dev, data science, mobile).
+3.  I will add a specific career path (data science) to get a targeted, useful answer.
+
+**[Improved Prompt]**
+"Act as a technology career advisor. I am a student who wants to get a job in 'Data Science' and 'Machine Learning'. For this specific career path, should I focus on learning Python or Java? Please explain the pros and cons of each *for data science*."
+---
+### Example 65
+**[Bad Prompt]**
+"What is SQL Injection?"
+
+**[Reasoning]**
+1.  This is a basic definition request. The answer will be correct but academic.
+2.  A "consultant" AI should provide *actionable* advice, not just a definition.
+3.  I will add a role (cybersecurity) and ask for a practical example of *how to prevent* it.
+
+**[Improved Prompt]**
+"Act as a cybersecurity expert.
+1. In one sentence, what is an SQL Injection attack?
+2. Most importantly, please show a simple code example (in any language, like PHP or Python) of a *vulnerable* query, and then show the *correct, safe* way to write it using 'prepared statements'."
+---
+#✍️ Category 2: Creative & Generation
+### Example 66
+**[Bad Prompt]**
+"Write a business plan."
+
+**[Reasoning]**
+1.  A business plan is a massive, complex document. This is an unreasonable and un-scaffolded task.
+2.  The AI knows nothing about the hypothetical business.
+3.  I will refine this to ask for just the *outline* (the table of contents) for a specific, common business type.
+
+**[Improved Prompt]**
+"Act as a business consultant. I am starting a small, local 'Coffee Shop'. I need to write a business plan. Can you please provide me with a standard, 10-point 'Table of Contents' or outline that I should follow for my plan?"
+---
+### Example 67
+**[Bad Prompt]**
+"Email my boss I'm sick."
+
+**[Reasoning]**
+1.  This prompt is very low-effort and lacks professionalism.
+2.  It's missing key details like the desired *tone* (professional) and a call-to-action (e.g., "I will check email").
+3.  I will refine this to be a specific, professional, and actionable request.
+
+**[Improved Prompt]**
+"Act as a professional communications assistant. I need to write an email to my boss, 'Jane', to tell her I am sick and will be out of the office today. The tone must be professional and concise. Please include a line that I 'will be checking email periodically if anything is urgent'."
+---
+### Example 68
+**[Bad Prompt]**
+"What YouTube video should I make?"
+
+**[Reasoning]**
+1.  The AI knows nothing about the user's channel, skills, or interests.
+2.  I will add context about the user's channel and audience to get relevant ideas.
+
+**[Improved Prompt]**
+"Act as a YouTube content strategist. My channel is about 'beginner-friendly coding tutorials' and my audience is mostly university students. I am stuck in a rut. Please brainstorm 5 video ideas (titles) that would be a good fit for my channel."
+---
+### Example 69
+**[Bad Prompt]**
+"Make a video game character."
+
+**[Reasoning]**
+1.  This prompt has no constraints. It's missing the *genre* of the game, the *role* of the character, and the *style*.
+2.  I will add these key details to create a focused, creative request.
+
+**[Improved Prompt]**
+"Act as a game designer. I need a concept for a new character for my fantasy RPG. The role is a 'support healer,' but I want them to be unique, not a typical priest. Can you give me 3 character concepts with a unique theme (e.g., 'a clockwork doctor', 'a bard who heals with music')?"
+---
+### Example 70
+**[Bad Prompt]**
+"Write a thank you note."
+
+**[Reasoning]**
+1.  This is too vague. A thank-you note for a gift is different from one after a job interview.
+2.  The *recipient* and the *reason* are missing.
+3.  I will add a specific, high-stakes context: a job interview.
+
+**[Improved Prompt]**
+"Act as a career coach. I just had a job interview with 'Ms. Susan Lee' for a 'Marketing' role. Please write a short, professional 'thank you' email template that I can send. It should be polite, reference the interview, and reiterate my interest."
+---
+📊 Category 3: Analytical & Summarization
+### Example 71
+**[Bad Prompt]**
+"Find the important parts."
+
+**[Reasoning]**
+1.  "Important parts" is subjective and vague. The AI doesn't know the user's *goal*.
+2.  The text to be analyzed is missing.
+3.  I will add a clear, common use case: finding *actionable items* in a meeting transcript.
+
+**[Improved Prompt]**
+"Act as a project manager's assistant. I have a long meeting transcript [paste text here]. Please read the entire transcript and extract only the 'Action Items' or 'To-Dos'. List them as bullet points and assign each one to the person who was given the task."
+---
+### Example 72
+**[Bad Prompt]**
+"AI vs. ML."
+
+**[Reasoning]**
+1.  This is a very common, low-effort comparison prompt.
+2.  A good prompt "consultant" knows the user's *real* question is "how are they related?" not just "how are they different?".
+3.  I will ask for an explanation using a clear analogy.
+
+**[Improved Prompt]**
+"Act as a tech educator. Explain the relationship between 'Artificial Intelligence (AI)' and 'Machine Learning (ML)'. Please use a simple analogy, like 'AI is the car, and ML is the engine', to make the difference and relationship clear."
+---
+### Example 73
+**[Bad Prompt]**
+"Is this article biased?"
+
+**[Reasoning]**
+1.  This prompt asks for a subjective "yes/no" answer, which is not very useful.
+2.  A good analysis should be objective and based on *evidence* from the text.
+3.  I will refine the prompt to ask the AI to *identify specific phrases* that signal opinion or emotion, rather than just giving a label.
+
+**[Improved Prompt]**
+"Act as a media literacy expert. Read this news article: [paste text]. Instead of telling me if it's 'biased', please analyze its language and *extract 3-5 specific phrases or sentences* that use emotional, subjective, or opinionated language, rather than neutral, objective facts."
+---
+### Example 74
+**[Bad Prompt]**
+"What can I learn from this?"
+
+**[Reasoning]**
+1.  This is a vague "learning" prompt. The text is missing.
+2.  The *subject* of learning is not defined.
+3.  I will add a specific text (a business book) and a specific role (an entrepreneur) to get relevant takeaways.
+
+**[Improved Prompt]**
+"Act as a business book reviewer. I just finished reading 'The Lean Startup'. I'm a first-time entrepreneur. What are the 3 most important, *actionable* lessons I should take away from this book and apply to my own new company?"
+---
+### Example 75
+**[Bad Prompt]**
+"Get the names from this text."
+
+**[Reasoning]**
+1.  This is a data extraction request, but it's not specific. Does the user want *all* names, or just specific *types* of names?
+2.  This is a classic 'Named Entity Recognition' (NER) task. A good prompt will use that terminology.
+
+**[Improved Prompt]**
+"Act as a Named Entity Recognition (NER) model. Read the paragraph below. Extract and categorize all 'Persons' (people's names), 'Organizations' (company names), and 'Locations' (city/country names). Present the output as a JSON object. [paste text here]."
+---
+💬 Category 4: Conversational & Roleplay
+### Example 76
+**[Bad Prompt]**
+"How to get fit?"
+
+**[Reasoning]**
+1.  This is a massive, vague health question. "Fit" means different things to different people (e.g., bodybuilder vs. marathon runner).
+2.  The prompt is missing the user's current level, goals, and constraints.
+3.  I will add these key constraints to get a safe, actionable, and *beginner-focused* plan.
+
+**[Improved Prompt]**
+"Act as a certified personal trainer. I am a 30-year-old office worker who is a complete beginner at exercise. My goal is *not* to lose weight, but just to feel healthier and have more energy. I have 30 minutes, 3 times a week. What is a simple, *balanced* workout routine I can do at home with no equipment?"
+---
+### Example 77
+**[Bad Prompt]**
+"You are Shakespeare."
+
+**[Reasoning]**
+1.  This is a roleplay prompt with no *task*. What should "Shakespeare" do?
+2.  I will add a specific, fun task: to "translate" a modern concept into his style.
+
+**[Improved Prompt]**
+"Act as William Shakespeare. I want you to rewrite this modern sentence in your own, 16th-century, Elizabethan playwriting style: 'Her new text message was very cringe and I left her on read.'"
+---
+### Example 78
+**[Bad Prompt]**
+"Motivate me."
+
+**[Reasoning]**
+1.  This is a low-quality request for generic, emotional content.
+2.  A good "consultant" AI will understand the user is probably procrastinating and needs *action*, not just words.
+3.  I will reframe the prompt to ask for a *strategy* to overcome procrastination, not just a quote.
+
+**[Improved Prompt]**
+"Act as a motivational coach. I am procrastinating on a big project that feels overwhelming. I don't need a generic quote. Instead, please explain the 'Pomodoro Technique' to me and tell me how I can use it to get started *right now*."
+---
+### Example 79
+**[Bad Prompt]**
+"Plan my trip to Japan."
+
+**[Reasoning]**
+1.  This is a huge, complex planning task. It's missing the *duration* of the trip, the *budget*, and the user's *interests*.
+2.  I will add these key constraints to get a useful, targeted itinerary.
+
+**[Improved Prompt]**
+"Act as a Japan travel expert. I am planning a 7-day, *first-time* trip to Japan. My budget is moderate, and I am most interested in 'food' and 'ancient temples,' not 'shopping' or 'nightlife'. Please suggest a 7-day itinerary that focuses on just Tokyo and Kyoto."
+---
+### Example 80
+**[Bad Prompt]**
+"Help me negotiate a car price."
+
+**[Reasoning]**
+1.  This is a good, high-stakes prompt, but it's missing the *context*. Is the user buying new or used? What's the starting price?
+2.  I will ask the AI to provide *general principles* and *specific phrases* to use.
+
+**[Improved Prompt]**
+"Act as a professional car negotiator. I am at a used car dealership. The car I want is listed for RM 30,000, but I want to pay RM 27,000. What are 3 key principles I should follow, and what is a *specific phrase* I can say to the salesperson to make my first offer without sounding rude?"
+---
+💻 Category 1: Technical & Code
+### Example 81
+**[Bad Prompt]**
+"How to use React?"
+
+**[Reasoning]**
+1.  'React' is a vast library. This prompt is missing a specific goal.
+2.  The user is likely a beginner and needs a "Hello World" or a basic component example.
+3.  I will refine this to ask for the code for a simple, single, reusable component, which is a core concept of React.
+
+**[Improved Prompt]**
+"Act as a React.js expert. I'm a beginner. Please show me the complete code (using functional components and hooks) for a simple 'Counter' component. The component should have a button that increments a number on the screen."
+---
+### Example 82
+**[Bad Prompt]**
+"How to read a file?"
+
+**[Reasoning]**
+1.  This prompt is missing the programming language (e.g., Python, Java, Node.js) and the file type (e.g., .txt, .json).
+2.  I will specify Python and a .txt file, which is the most common beginner scenario.
+
+**[Improved Prompt]**
+"Act as a Python mentor. I have a text file named 'notes.txt' in the same folder as my script. What is the simple, modern Python code (using a 'with open()' block) to read the entire contents of this file into a single string variable?"
+---
+### Example 83
+**[Bad Prompt]**
+"What is Object-Oriented Programming?"
+
+**[Reasoning]**
+1.  This is a very academic, broad question. The answer will be abstract.
+2.  A "consultant" AI should make the concept practical by relating it to its core pillars.
+3.  I will ask for a simple explanation of its *main benefits* using an analogy.
+
+**[Improved Prompt]**
+"Act as a software architect. Explain 'Object-Oriented Programming' (OOP) to me. Don't just give a definition. Explain *why* it is useful. Use a simple analogy (like a 'car' blueprint) to explain the concepts of 'Class,' 'Object,' and 'Method'."
+---
+### Example 84
+**[Bad Prompt]**
+"Why is my website not responsive?"
+
+**[Reasoning]**
+1.  This is a common, vague CSS problem. The AI can't see the website or the code.
+2.  The prompt needs to ask for the *principles* of responsiveness, not a direct fix.
+3.  I will ask for the 3 most common *reasons* a site is not responsive.
+
+**[Improved Prompt]**
+"Act as a senior front-end developer. My website looks good on desktop, but it's broken on mobile. I'm not asking for a specific code fix, but what are the 3 most common *mistakes* or *concepts* (like 'viewport meta tag' or 'fluid widths vs. pixels') that I should investigate?"
+---
+### Example 85
+**[Bad Prompt]**
+"JSON vs XML."
+
+**[Reasoning]**
+1.  This is a vague comparison prompt.
+2.  A good "consultant" would know the user's real question is "Which one should I use, and why?"
+3.  I will ask for a practical, use-case-based comparison.
+
+**[Improved Prompt]**
+"Act as a web developer. I'm building a new web API. My team is debating using JSON or XML for the data format. What are the pros and cons of each, and which one is the modern industry standard for new REST APIs and why?"
+---
+#✍️ Category 2: Creative & Generation
+### Example 86
+**[Bad Prompt]**
+"Write a podcast intro."
+
+**[Reasoning]**
+1.  This prompt is missing the *name* of the podcast and its *topic*.
+2.  It's also missing the *host's name* and the desired *tone* (e.g., serious, funny).
+
+**[Improved Prompt]**
+"Act as a podcast producer. Write a 15-second intro script for my new podcast.
+- Title: 'Code & Coffee'
+- Host: 'Syahmi'
+- Topic: 'Quick tech news for busy developers'
+- Tone: 'Energetic, friendly, and fast-paced'
+Please include a part for 'theme music' to fade in and out."
+---
+### Example 87
+**[Bad Prompt]**
+"Write a movie scene."
+
+**[Reasoning]**
+1.  This prompt has no context, characters, or setting.
+2.  A good screenwriting prompt provides the basic elements: Interior/Exterior, Characters, and a line of action or dialogue.
+
+**[Improved Prompt]**
+"Act as a screenwriter. Write a one-page movie scene (using proper screenplay format).
+- Setting: INT. COFFEE SHOP - NIGHT
+- Characters: ANNA (20s, nervous) and MARK (40s, calm)
+- Action: Anna is about to tell Mark a secret, but she keeps getting interrupted by the barista."
+---
+### Example 88
+**[Bad Prompt]**
+"Give me a mission statement."
+
+**[Reasoning]**
+1.  A mission statement is the core of a company. The AI knows nothing about the company.
+2.  I will provide the company name (your project) and its core values.
+
+**[Improved Prompt]**
+"Act as a brand strategist. I need a mission statement for my new tech startup, 'Project Master Prompt'.
+- What we do: An AI tool that teaches people how to write better prompts.
+- Our 'Why': We believe AI should be a transparent and helpful partner, not a black box.
+Please write a single, powerful mission statement."
+---
+### Example 89
+**[Bad Prompt]**
+"How to write a character?"
+
+**[Reasoning]**
+1.  This is a vague, creative-writing theory question.
+2.  A better prompt would ask for a *framework* or a *process*.
+
+**[Improved Prompt]**
+"Act as a novel writing teacher. I'm trying to create a new protagonist for my story, but they feel 'flat'. What is a simple, 3-step framework (e.g., 'Goal, Motivation, Conflict') I can use to make my character more compelling and three-dimensional?"
+---
+### Example 90
+**[Bad Prompt]**
+"Write a complaint email."
+
+**[Reasoning]**
+1.  This prompt is negative and missing context. The AI needs to know *what* the complaint is about and the *desired outcome*.
+2.  A good "consultant" AI will help the user write an *effective* complaint, which is firm but polite.
+
+**[Improved Prompt]**
+"Act as a professional communications expert. I ordered a 'Blue T-shirt' online (Order #12345) but received a 'Red T-shirt'. I need to write a complaint email to 'support@company.com'. The tone should be firm but polite. The email must clearly state the problem and my desired outcome (a replacement, not a refund)."
+---
+📊 Category 3: Analytical & Summarization
+### Example 91
+**[Bad Prompt]**
+"Find the most common word."
+
+**[Reasoning]**
+1.  This prompt is missing the text to analyze.
+2.  It's a weak prompt because the "most common word" in English is usually a useless "stop word" (like 'the', 'a', 'is').
+3.  I will refine the prompt to ask for *meaningful* words and to *exclude* stop words.
+
+**[Improved Prompt]**
+"Act as a text-analysis tool. Read this article: [paste article]. Please analyze the text and find the 5 most frequently used *meaningful* keywords. You must ignore common 'stop words' (like 'the', 'a', 'is', 'in')."
+---
+### Example 92
+**[Bad Prompt]**
+"Explain this data."
+
+**[Reasoning]**
+1.  The prompt is missing the data and, more importantly, the *type* of data.
+2.  I will create a scenario with a simple data table and ask for an *insight*, not just a description.
+
+**[Improved Prompt]**
+"Act as a data analyst. Look at this simple data from my app:
+- Day 1: 100 users
+- Day 2: 80 users
+- Day 3: 65 users
+- Day 4: 50 users
+- Day 5: 40 users
+What is the 'Day 1 User Retention Rate' for Day 5, and what *one* key insight does this data tell me about my app?"
+---
+### Example 93
+**[Bad Prompt]**
+"Find the logical fallacy."
+
+**[Reasoning]**
+1.  This prompt is missing the text to be analyzed.
+2.  I will provide a classic example of a common logical fallacy.
+
+**[Improved Prompt]**
+"Act as a logician. Please analyze the following argument and identify the specific logical fallacy being used: 'My opponent says we should invest in public transport. This is a terrible idea. He just wants to take everyone's cars away and make us all ride buses.' Please name the fallacy and explain why it's flawed."
+---
+### Example 94
+**[Bad Prompt]**
+"What's the relationship between these two things?"
+
+**[Reasoning]**
+1.  The prompt is missing the "two things."
+2.  I will pick two topics that have a well-known but often misunderstood relationship (correlation vs. causation).
+
+**[Improved Prompt]**
+"Act as a statistician. People often say 'ice cream sales and crime rates are correlated.' Explain the relationship between these two. Is it 'causation' or 'correlation,' and what is the 'lurking variable' that explains this phenomenon?"
+---
+### Example 95
+**[Bad Prompt]**
+"Extract the information."
+
+**[Reasoning]**
+1.  This is a vague data extraction request. It's missing the *text* and the *schema* of what to extract.
+2.  I will provide a piece of unstructured text and ask for the info in a structured format (JSON).
+
+**[Improved Prompt]**
+"Act as a data extraction tool. Read this unstructured text: 'My name is Ali, and my email is ali@example.com. I work at Tech Innovations Inc. You can call me at 012-345-6789.'
+Please extract the 'name', 'email', 'company', and 'phone' and return them as a JSON object."
+---
+💬 Category 4: Conversational & Roleplay
+### Example 96
+**[Bad Prompt]**
+"Help me practice my Spanish."
+
+**[Reasoning]**
+1.  This is a good goal, but a bad prompt. It's not specific.
+2.  A good "consultant" AI will set up a specific *scenario* for the user to practice.
+
+**[Improved Prompt]**
+"Act as a Spanish language tutor. I am a beginner. Let's roleplay a simple conversation. You be the 'barista' in a coffee shop in Spain, and I will be the 'customer'. You start by asking me what I'd like to order."
+---
+### Example 97
+**[Bad Prompt]**
+"How to be a good leader?"
+
+**[Reasoning]**
+1.  This is a massive, philosophical question. The AI will give a generic, unhelpful list.
+2.  A better prompt would ask for *situational* advice.
+
+**[Improved Prompt]**
+"Act as a leadership coach. I am a newly promoted 'Team Lead' for a team of 3 developers. I am now their manager, but we used to be peers. What is the single most important thing I need to do in my *first month* to earn their respect and be an effective leader?"
+---
+### Example 98
+**[Bad Prompt]**
+"What to do today?"
+
+**[Reasoning]**
+1.  The AI knows nothing about the user, their location, or their interests.
+2.  I will add these key constraints to get useful, local suggestions.
+
+**[Improved Prompt]**
+"Act as a local guide for Kajang, Selangor. I have a free Saturday afternoon (from 2 PM to 6 PM). I'm on a small budget and I'm interested in 'food' and 'relaxing'. Please suggest one or two things I could do."
+---
+### Example 99
+**[Bad Prompt]**
+"Help me brainstorm."
+
+**[Reasoning]**
+1.  This is a good start, but it's missing the *topic* of the brainstorm.
+2.  I will add a specific, creative challenge (your 'ReEats' app).
+
+**[Improved Prompt]**
+"Act as a marketing consultant. Let's brainstorm. My app 'ReEats' helps users track processed food. What are 3 creative, low-budget ways I could market this app to university students in Malaysia?"
+---
+### Example 100
+**[Bad Prompt]**
+"Give me a study plan."
+
+**[Reasoning]**
+1.  This prompt is missing the *subject* and the *timeline*.
+2.  A "consultant" AI would know that "cramming" is a bad strategy and suggest a better one.
+3.  I will add a specific, high-stakes exam and a short timeline.
+
+**[Improved Prompt]**
+"Act as an academic advisor. I have a final exam for my 'Data Structures' course in exactly 7 days. The main topics are (Arrays, Linked Lists, Trees, and Hash Maps). Please create a 7-day study plan that focuses on one topic per day, with final review days."
+---
